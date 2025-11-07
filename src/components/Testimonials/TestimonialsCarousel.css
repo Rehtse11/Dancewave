@@ -1,0 +1,125 @@
+.testimonials-carousel {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.testimonials-carousel .carousel-indicators button {
+  background-color: var(--primary-color);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.testimonials-carousel .carousel-control-prev,
+.testimonials-carousel .carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 1;
+}
+
+.testimonials-carousel .carousel-control-prev {
+  left: -70px;
+}
+
+.testimonials-carousel .carousel-control-next {
+  right: -70px;
+}
+
+.testimonials-carousel .carousel-control-prev:hover,
+.testimonials-carousel .carousel-control-next:hover {
+  opacity: 0.8;
+}
+
+.testimonial-card {
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.testimonial-image-wrapper {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--primary-color);
+  box-shadow: 0 5px 15px rgba(218, 165, 32, 0.3);
+}
+
+.testimonial-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.star-icon {
+  color: #ddd;
+  font-size: 1.2rem;
+}
+
+.star-icon.filled {
+  color: #FFD700;
+  fill: #FFD700;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+  font-style: italic;
+}
+
+.testimonial-name {
+  color: var(--dark-color);
+  font-size: 1.2rem;
+}
+
+.testimonial-role {
+  font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+  .testimonials-carousel .carousel-control-prev {
+    left: -50px;
+  }
+  
+  .testimonials-carousel .carousel-control-next {
+    right: -50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-carousel .carousel-control-prev,
+  .testimonials-carousel .carousel-control-next {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .testimonials-carousel .carousel-control-prev {
+    left: -20px;
+  }
+  
+  .testimonials-carousel .carousel-control-next {
+    right: -20px;
+  }
+  
+  .testimonial-card {
+    border-radius: 20px;
+  }
+  
+  .testimonial-text {
+    font-size: 1rem;
+  }
+}
